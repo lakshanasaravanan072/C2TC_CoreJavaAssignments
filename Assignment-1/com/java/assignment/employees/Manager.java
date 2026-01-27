@@ -1,4 +1,4 @@
-package com.swetha.assignment.employees;
+package com.java.assignment.employees;
 
 public class Manager extends Employee {
     private String department;

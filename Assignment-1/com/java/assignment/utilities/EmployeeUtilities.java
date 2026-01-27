@@ -1,6 +1,6 @@
-package com.swetha.assignment.utilities;
+package com.java.assignment.utilities;
 
-import com.swetha.assignment.employees.Employee;
+import com.java.assignment.employees.Employee;
 
 public class EmployeeUtilities {
     public static void printEmployeeInfo(Employee employee) {

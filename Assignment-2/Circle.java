@@ -13,6 +13,8 @@ public class Circle {
 
         System.out.println("Enter Colour:");
         colour = sc.next();
+        
+        sc.close();
     }
 
     void calcArea() {
@@ -25,4 +27,5 @@ public class Circle {
         c.getInput();
         c.calcArea();
     }
+    
 }

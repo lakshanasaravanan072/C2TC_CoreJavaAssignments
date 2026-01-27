@@ -1,4 +1,4 @@
-package com.swetha.assignment.employees;
+package com.java.assignment.employees;
 
 public class Employee {
     private String name;
@@ -17,8 +17,8 @@ public class Employee {
     public int getEmployeeId() { return employeeId; }
     public void setEmployeeId(int employeeId) { this.employeeId = employeeId; }
 
-    protected double getSalary() { return salary; }
-    protected void setSalary(double salary) { this.salary = salary; }
+    public double getSalary() { return salary; }
+    public void setSalary(double salary) { this.salary = salary; }
 
     public void displayDetails() {
         System.out.println("Name: " + name);

@@ -22,6 +22,8 @@ public class Commission {
 
         System.out.println("Enter Sales Amount:");
         salesAmount = sc.nextDouble();
+        
+        sc.close();
     }
 
     void calculateCommission() {

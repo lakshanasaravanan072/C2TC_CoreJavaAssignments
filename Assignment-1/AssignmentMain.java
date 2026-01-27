@@ -1,6 +1,6 @@
-import com.swetha.assignment.employees.Manager;
-import com.swetha.assignment.employees.Developer;
-import com.swetha.assignment.utilities.EmployeeUtilities;
+import com.java.assignment.employees.Developer;
+import com.java.assignment.employees.Manager;
+import com.java.assignment.utilities.EmployeeUtilities;
 
 public class AssignmentMain {
     public static void main(String[] args) {

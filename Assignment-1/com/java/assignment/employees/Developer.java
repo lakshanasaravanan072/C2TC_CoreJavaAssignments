@@ -1,4 +1,4 @@
-package com.swetha.assignment.employees;
+package com.java.assignment.employees;
 
 public class Developer extends Employee {
     private String programmingLanguage;
